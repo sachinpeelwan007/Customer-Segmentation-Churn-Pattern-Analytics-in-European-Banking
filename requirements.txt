@@ -4,4 +4,4 @@ matplotlib
 seaborn
 scikit-learn
 streamlit
-ploty
+plotly
